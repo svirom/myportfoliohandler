@@ -1,3 +1,6 @@
+.env
+coindesk-portfolios-*.json
+
 # Logs
 logs
 *.log
