@@ -26,6 +26,7 @@
 
 ## Конвенції
 
+- **Мова:** англійською код, коміти, гілки, Issues, PR і README. Українською `PROJECT.md`, `CLAUDE.md` і спілкування.
 - **Структура:** `web` (Next.js 16, TypeScript), `api` (Laravel 13, лише API), PostgreSQL. Усе запускається в Docker.
 - **Один домен:** Caddy віддає `/api` на Laravel, решту на Next.js.
 - **Git:** `feature/*` → PR → `main` із зеленим CI. Одна функція дорівнює одному PR, в описі `Closes #…`.
